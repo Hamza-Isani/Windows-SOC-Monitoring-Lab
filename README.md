@@ -126,10 +126,9 @@ The `raw_exports/` and `reports/` directories are used locally and are excluded 
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Hamza-Isani/Windows-SOC-Monitoring-Lab.git
 ```
 
-Replace the placeholder with the actual repository URL.
 
 ### 2. Navigate into the project
 
@@ -334,4 +333,4 @@ This project was developed for educational and cybersecurity portfolio purposes.
 
 **Project:** Windows SOC Monitoring and Threat Detection Lab  
 **Category:** Cybersecurity / Security Operations  
-**Technologies:** Python, Pandas, Streamlit, Pytest, Windows Security Logs
+**Technologies:** Python, Pandas, Streamlit, Pytest, Windows Security Logs 
