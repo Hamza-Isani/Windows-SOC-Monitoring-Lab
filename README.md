@@ -277,7 +277,23 @@ The real-data run demonstrated event collection and analysis. It did not demonst
 
 ## Screenshots and Evidence
 
-Screenshots demonstrating the application and testing results are available in the `screenshots/` directory.
+The following screenshots demonstrate the SOC monitoring dashboard, automated testing, real Windows Security event collection and security event analysis.
+
+### 1. SOC Monitoring Dashboard
+
+![SOC Monitoring Dashboard](screenshots/01_soc_dashboard.png)
+
+### 2. Automated Tests
+
+![Automated Test Results](screenshots/02_automated_tests.png)
+
+### 3. Windows Security Event Collection
+
+![Windows Event Collection](screenshots/03_windows_event_collection.png)
+
+### 4. Real Windows Event Analysis
+
+![Real Event Analysis](screenshots/04_real_event_analysis.png)
 
 1. `01_soc_dashboard.png` – Streamlit SOC monitoring dashboard.
 2. `02_automated_tests.png` – Automated test results.
