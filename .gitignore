@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+raw_exports/
+*.evtx
+.env
+.env.*
+!.env.example
+
+# Generated reports
+reports/*.csv
+reports/*.json
+
+# Python and editor files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
